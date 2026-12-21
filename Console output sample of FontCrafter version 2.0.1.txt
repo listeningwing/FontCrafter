@@ -1,0 +1,295 @@
+Console output sample of FontCrafter version 2.0.1
+https://apps.apple.com/us/app/fontcrafter/id6813784347
+
+
+[Inspector] hasColorTables=1, Sbix=0, Colr=1, CPAL=1, Svg=0, CBDT=0, CBLC=0
+[Inspector] font has colors: yes, units_per_em: 2048
+
+==================== SFNT COMPILATION BINARY LAYOUT MAP ======================================
+Total File Footprint: 2072388 bytes    |   Total Compiled Tables: 22
+----------------------------------------------------------------------------------------------
+ Tag  |   Start Offset (Hex)          |   End Offset (Hex)            |  Length (Bytes) 
+----------------------------------------------------------------------------------------------
+ COLR | 0x001D91F4 (Decimal: 1937908) | 0x001EF992 (Decimal: 2029970) |   92062 bytes
+      └─ [INFO] Trailing zero alignment: +2 bytes (Physical table boundary ends at 0x001EF994)
+ CPAL | 0x001EF994 (Decimal: 2029972) | 0x001EFF1C (Decimal: 2031388) |    1416 bytes
+ DSIG | 0x001F817C (Decimal: 2064764) | 0x001F9F44 (Decimal: 2072388) |    7624 bytes
+ GDEF | 0x001EFF1C (Decimal: 2031388) | 0x001EFFA0 (Decimal: 2031520) |     132 bytes
+ GPOS | 0x001EFFA0 (Decimal: 2031520) | 0x001F0CB6 (Decimal: 2034870) |    3350 bytes
+      └─ [INFO] Trailing zero alignment: +2 bytes (Physical table boundary ends at 0x001F0CB8)
+ GSUB | 0x001F0CB8 (Decimal: 2034872) | 0x001F8136 (Decimal: 2064694) |   29822 bytes
+      └─ [INFO] Trailing zero alignment: +2 bytes (Physical table boundary ends at 0x001F8138)
+ OS/2 | 0x000001E8 (Decimal:     488) | 0x00000248 (Decimal:     584) |      96 bytes
+ cmap | 0x0000C0BC (Decimal:   49340) | 0x0001100B (Decimal:   69643) |   20303 bytes
+      └─ [INFO] Trailing zero alignment: +1 bytes (Physical table boundary ends at 0x0001100C)
+ cvt  | 0x00011E90 (Decimal:   73360) | 0x0001207A (Decimal:   73850) |     490 bytes
+      └─ [INFO] Trailing zero alignment: +2 bytes (Physical table boundary ends at 0x0001207C)
+ fpgm | 0x0001100C (Decimal:   69644) | 0x0001198F (Decimal:   72079) |    2435 bytes
+      └─ [INFO] Trailing zero alignment: +1 bytes (Physical table boundary ends at 0x00011990)
+ gasp | 0x001D91E8 (Decimal: 1937896) | 0x001D91F4 (Decimal: 1937908) |      12 bytes
+ glyf | 0x0001DEF4 (Decimal:  122612) | 0x001D6618 (Decimal: 1926680) | 1804068 bytes
+ head | 0x0000016C (Decimal:     364) | 0x000001A2 (Decimal:     418) |      54 bytes
+      └─ [INFO] Trailing zero alignment: +2 bytes (Physical table boundary ends at 0x000001A4)
+ hhea | 0x000001A4 (Decimal:     420) | 0x000001C8 (Decimal:     456) |      36 bytes
+ hmtx | 0x00000248 (Decimal:     584) | 0x0000C0BC (Decimal:   49340) |   48756 bytes
+ kern | 0x001D6618 (Decimal: 1926680) | 0x001D86D6 (Decimal: 1935062) |    8382 bytes
+      └─ [INFO] Trailing zero alignment: +2 bytes (Physical table boundary ends at 0x001D86D8)
+ loca | 0x0001207C (Decimal:   73852) | 0x0001DEF4 (Decimal:  122612) |   48760 bytes
+ maxp | 0x000001C8 (Decimal:     456) | 0x000001E8 (Decimal:     488) |      32 bytes
+ meta | 0x001F8138 (Decimal: 2064696) | 0x001F817A (Decimal: 2064762) |      66 bytes
+      └─ [INFO] Trailing zero alignment: +2 bytes (Physical table boundary ends at 0x001F817C)
+ name | 0x001D86D8 (Decimal: 1935064) | 0x001D91C7 (Decimal: 1937863) |    2799 bytes
+      └─ [INFO] Trailing zero alignment: +1 bytes (Physical table boundary ends at 0x001D91C8)
+ post | 0x001D91C8 (Decimal: 1937864) | 0x001D91E8 (Decimal: 1937896) |      32 bytes
+ prep | 0x00011990 (Decimal:   72080) | 0x00011E8F (Decimal:   73359) |    1279 bytes
+      └─ [INFO] Trailing zero alignment: +1 bytes (Physical table boundary ends at 0x00011E90)
+==============================================================================================
+
+[Info] font family name: Segoe UI Emoji
+[Inspector] Starting extraction loop for format COLR over 12189 glyphs
+[Inspector] extract color glyph pair from raw Fh, COLRv0 count=2786, COLRv1 count=0
+[Inspector] extraction completed, found 3405 valid color glyph entries.
+[Info] original valid glyph count: 3405
+[Inspector] inspect and render color glyph for GID: 0x11bf
+[Info] glyph format: FT_GLYPH_FORMAT_OUTLINE
+[Inspector] Unified CPAL/COLR load ColrV0 for GID: 0x11bf
+[Okay] Layer successfully loaded layerGlyphID=0x11c0, glyphID=0x11bf
+[Okay] Layer successfully loaded and outline rendered, layerGlyphID=0x11c0, glyphID=0x11bf
+[Okay] Layer successfully loaded layerGlyphID=0x11c1, glyphID=0x11bf
+[Okay] Layer successfully loaded and outline rendered, layerGlyphID=0x11c1, glyphID=0x11bf
+[Okay] Layer successfully loaded layerGlyphID=0x11c2, glyphID=0x11bf
+[Okay] Layer successfully loaded and outline rendered, layerGlyphID=0x11c2, glyphID=0x11bf
+[Okay] Layer successfully loaded layerGlyphID=0x11c3, glyphID=0x11bf
+[Okay] Layer successfully loaded and outline rendered, layerGlyphID=0x11c3, glyphID=0x11bf
+[Inspector] Unified CPAL/COLR load ColrV0 return(1) for GID: 0x11bf
+[Inspector] inspect and render color glyph return <ColorGlyph: 0x60000267db80> for GID: 0x11bf
+---------------------
+Glyph 0x11bf (layer #0):
+Opacity: 1.00
+Blend Mode: Clear
+Fill Color: #000000
+Fill Type: solid fill
+Path 0x600000e42f40:
+  moveto (2412, 638)
+    curveto (2412, 604.667) (2406.67, 573) (2396, 543)
+    curveto (2385.33, 513) (2370.33, 486) (2351, 462)
+    curveto (2331.67, 438) (2308.33, 417.333) (2281, 400)
+    curveto (2254.33, 383.333) (2224.67, 371.667) (2192, 365)
+    lineto (2302, 219)
+    curveto (2314, 203) (2323.33, 185.333) (2330, 166)
+    curveto (2336.67, 147.333) (2340, 128) (2340, 108)
+    curveto (2340, 83.3333) (2335.33, 60) (2326, 38)
+    curveto (2316.67, 16) (2303.67, -3) (2287, -19)
+    curveto (2271, -35.6667) (2252, -48.6667) (2230, -58)
+    curveto (2208.67, -67.3333) (2185.67, -72) (2161, -72)
+    lineto (1981, -72)
+    lineto (1981, -179)
+    curveto (1981, -204.333) (1976.33, -227.667) (1967, -249)
+    curveto (1957.67, -271) (1944.67, -290) (1928, -306)
+    curveto (1912, -322.667) (1893, -335.667) (1871, -345)
+    curveto (1849, -354.333) (1825.67, -359) (1801, -359)
+    curveto (1776.33, -359) (1751.33, -353.333) (1726, -342)
+    curveto (1700.67, -331.333) (1680.33, -316.333) (1665, -297)
+    lineto (1334, 126)
+    lineto (1007, -291)
+    curveto (989.667, -312.333) (969, -329) (945, -341)
+    curveto (921, -353) (895, -359) (867, -359)
+    curveto (841.667, -359) (818, -354.333) (796, -345)
+    curveto (774.667, -335.667) (755.667, -322.667) (739, -306)
+    curveto (723, -290) (710.333, -271) (701, -249)
+    curveto (691.667, -227.667) (687, -204.333) (687, -179)
+    lineto (687, -72)
+    lineto (508, -72)
+    curveto (482.667, -72) (459, -67.3333) (437, -58)
+    curveto (415.667, -48.6667) (396.667, -35.6667) (380, -19)
+    curveto (364, -3) (351.333, 15.6667) (342, 37)
+    curveto (332.667, 59) (328, 82.6667) (328, 108)
+    curveto (328, 129.333) (331.333, 149) (338, 167)
+    curveto (344.667, 185) (354.333, 202.333) (367, 219)
+    lineto (476, 365)
+    curveto (443.333, 372.333) (413.333, 384.333) (386, 401)
+    curveto (359.333, 417.667) (336.333, 438) (317, 462)
+    curveto (297.667, 486) (282.667, 513) (272, 543)
+    curveto (261.333, 573) (256, 604.667) (256, 638)
+    lineto (256, 1445)
+    curveto (256, 1483.67) (263, 1520) (277, 1554)
+    curveto (291.667, 1588) (311.333, 1617.33) (336, 1642)
+    curveto (361.333, 1667.33) (390.667, 1687.33) (424, 1702)
+    curveto (458, 1716.67) (494.667, 1724) (534, 1724)
+    curveto (555.333, 1724) (576.333, 1721.67) (597, 1717)
+    curveto (617.667, 1712.33) (637.667, 1705) (657, 1695)
+    lineto (1052, 1490)
+    curveto (1073.33, 1512.67) (1095, 1530) (1117, 1542)
+    curveto (1139, 1554.67) (1161.67, 1564) (1185, 1570)
+    curveto (1208.33, 1576) (1232.67, 1579.33) (1258, 1580)
+    curveto (1284, 1581.33) (1311.67, 1582) (1341, 1582)
+    curveto (1368.33, 1582) (1394.33, 1581) (1419, 1579)
+    curveto (1443.67, 1577.67) (1467, 1574) (1489, 1568)
+    curveto (1511.67, 1562) (1533.33, 1552.67) (1554, 1540)
+    curveto (1575.33, 1528) (1596, 1511.33) (1616, 1490)
+    lineto (2009, 1694)
+    curveto (2028.33, 1704) (2048.67, 1711.33) (2070, 1716)
+    curveto (2092, 1721.33) (2113.67, 1724) (2135, 1724)
+    curveto (2173.67, 1724) (2209.67, 1716.67) (2243, 1702)
+    curveto (2277, 1687.33) (2306.33, 1667.33) (2331, 1642)
+    curveto (2356.33, 1616.67) (2376, 1587) (2390, 1553)
+    curveto (2404.67, 1519.67) (2412, 1483.67) (2412, 1445)
+    lineto (2412, 638)
+    closepath
+
+---------------------
+Glyph 0x11bf (layer #1):
+Opacity: 1.00
+Blend Mode: Clear
+Fill Color: #F45B98
+Fill Type: solid fill
+Path 0x600000e76e20:
+  moveto (2268, 1438)
+    lineto (2268, 647)
+    lineto (1801, 647)
+    lineto (2188, 129)
+    curveto (2190.67, 125.667) (2192.67, 122) (2194, 118)
+    curveto (2196, 114.667) (2197, 110.667) (2197, 106)
+    curveto (2197, 96) (2193.33, 87.3333) (2186, 80)
+    curveto (2179.33, 73.3333) (2171, 70) (2161, 70)
+    lineto (1837, 70)
+    lineto (1837, -181)
+    curveto (1837, -191) (1833.33, -199.333) (1826, -206)
+    curveto (1819.33, -213.333) (1811, -217) (1801, -217)
+    curveto (1789.67, -217) (1780.67, -212.667) (1774, -204)
+    lineto (1334, 358)
+    lineto (894, -204)
+    curveto (887.333, -212.667) (878.333, -217) (867, -217)
+    curveto (857, -217) (848.333, -213.333) (841, -206)
+    curveto (834.333, -199.333) (831, -191) (831, -181)
+    lineto (831, 70)
+    lineto (508, 70)
+    curveto (498, 70) (489.333, 73.3333) (482, 80)
+    curveto (475.333, 87.3333) (472, 96) (472, 106)
+    curveto (472, 114) (474.667, 121.667) (480, 129)
+    lineto (867, 645)
+    lineto (400, 645)
+    lineto (400, 1438)
+    curveto (400, 1457.33) (403, 1475.33) (409, 1492)
+    curveto (415.667, 1509.33) (424.667, 1524.33) (436, 1537)
+    curveto (448, 1549.67) (462, 1559.67) (478, 1567)
+    curveto (494.667, 1574.33) (513, 1578) (533, 1578)
+    curveto (554.333, 1578) (574.333, 1573.33) (593, 1564)
+    lineto (1118, 1292)
+    lineto (1550, 1292)
+    lineto (2075, 1564)
+    curveto (2093.67, 1573.33) (2113.67, 1578) (2135, 1578)
+    curveto (2155, 1578) (2173, 1574.33) (2189, 1567)
+    curveto (2205.67, 1559.67) (2219.67, 1549.67) (2231, 1537)
+    curveto (2243, 1524.33) (2252, 1509.33) (2258, 1492)
+    curveto (2264.67, 1475.33) (2268, 1457.33) (2268, 1438)
+    closepath
+
+---------------------
+Glyph 0x11bf (layer #2):
+Opacity: 1.00
+Blend Mode: Clear
+Fill Color: #D02265
+Fill Type: solid fill
+Path 0x600000e430f0:
+  moveto (400, 636)
+    curveto (400, 656.667) (403.333, 676.333) (410, 695)
+    curveto (416.667, 713.667) (426.333, 730) (439, 744)
+    curveto (451.667, 758) (466.667, 769) (484, 777)
+    curveto (501.333, 785) (521, 789) (543, 789)
+    lineto (1190, 789)
+    lineto (593, 516)
+    curveto (573, 506.667) (553, 502) (533, 502)
+    curveto (514.333, 502) (496.667, 505.333) (480, 512)
+    curveto (464, 519.333) (450, 529) (438, 541)
+    curveto (426, 553) (416.667, 567) (410, 583)
+    curveto (403.333, 599.667) (400, 617.333) (400, 636)
+    closepath
+  moveto (2125, 789)
+    curveto (2145, 789) (2163.67, 785) (2181, 777)
+    curveto (2198.33, 769.667) (2213.33, 759.333) (2226, 746)
+    curveto (2239.33, 733.333) (2249.67, 718.333) (2257, 701)
+    curveto (2264.33, 683.667) (2268, 665) (2268, 645)
+    curveto (2268, 625) (2264.67, 606.333) (2258, 589)
+    curveto (2252, 571.667) (2243.33, 556.333) (2232, 543)
+    curveto (2220.67, 530.333) (2206.67, 520.333) (2190, 513)
+    curveto (2174, 505.667) (2155.67, 502) (2135, 502)
+    curveto (2115, 502) (2095, 506.667) (2075, 516)
+    lineto (1478, 789)
+    lineto (2125, 789)
+    closepath
+  moveto (1693, 897)
+    curveto (1693, 887) (1689.33, 878.333) (1682, 871)
+    curveto (1675.33, 864.333) (1667, 861) (1657, 861)
+    curveto (1647.67, 861) (1639.33, 864.667) (1632, 872)
+    lineto (1507, 996)
+    lineto (1507, 1085)
+    lineto (1632, 1210)
+    curveto (1638.67, 1216.67) (1647, 1220) (1657, 1220)
+    curveto (1667, 1220) (1675.33, 1216.33) (1682, 1209)
+    curveto (1689.33, 1202.33) (1693, 1194) (1693, 1184)
+    curveto (1693, 1174) (1689.67, 1165.67) (1683, 1159)
+    lineto (1601, 1077)
+    lineto (1801, 1077)
+    curveto (1811, 1077) (1819.33, 1073.33) (1826, 1066)
+    curveto (1833.33, 1059.33) (1837, 1051) (1837, 1041)
+    curveto (1837, 1031) (1833.33, 1022.33) (1826, 1015)
+    curveto (1819.33, 1008.33) (1811, 1005) (1801, 1005)
+    lineto (1601, 1005)
+    lineto (1683, 922)
+    curveto (1689.67, 915.333) (1693, 907) (1693, 897)
+    closepath
+  moveto (1068, 1005)
+    lineto (867, 1005)
+    curveto (857, 1005) (848.333, 1008.33) (841, 1015)
+    curveto (834.333, 1022.33) (831, 1031) (831, 1041)
+    curveto (831, 1051) (834.333, 1059.33) (841, 1066)
+    curveto (848.333, 1073.33) (857, 1077) (867, 1077)
+    lineto (1068, 1077)
+    lineto (985, 1159)
+    curveto (977.667, 1166.33) (974, 1174.67) (974, 1184)
+    curveto (974, 1193.33) (977.667, 1201.67) (985, 1209)
+    curveto (992.333, 1216.33) (1000.67, 1220) (1010, 1220)
+    curveto (1020.67, 1220) (1029.33, 1216.67) (1036, 1210)
+    lineto (1161, 1085)
+    lineto (1161, 996)
+    lineto (1036, 872)
+    curveto (1028.67, 864.667) (1020, 861) (1010, 861)
+    curveto (1000.67, 861) (992.333, 864.667) (985, 872)
+    curveto (977.667, 879.333) (974, 887.667) (974, 897)
+    curveto (974, 906.333) (977.667, 914.667) (985, 922)
+    lineto (1068, 1005)
+    closepath
+
+---------------------
+Glyph 0x11bf (layer #3):
+Opacity: 1.00
+Blend Mode: Clear
+Fill Color: #F8A9CB
+Fill Type: solid fill
+Path 0x600000e432a0:
+  moveto (1550, 789)
+    curveto (1550, 769) (1546, 750.333) (1538, 733)
+    curveto (1530.67, 715.667) (1520.33, 700.333) (1507, 687)
+    curveto (1494.33, 674.333) (1479.33, 664) (1462, 656)
+    curveto (1444.67, 648.667) (1426, 645) (1406, 645)
+    lineto (1262, 645)
+    curveto (1242, 645) (1223.33, 648.667) (1206, 656)
+    curveto (1188.67, 664) (1173.33, 674.333) (1160, 687)
+    curveto (1147.33, 700.333) (1137, 715.667) (1129, 733)
+    curveto (1121.67, 750.333) (1118, 769) (1118, 789)
+    lineto (1118, 1292)
+    curveto (1118, 1312) (1121.67, 1330.67) (1129, 1348)
+    curveto (1137, 1365.33) (1147.33, 1380.33) (1160, 1393)
+    curveto (1173.33, 1406.33) (1188.67, 1416.67) (1206, 1424)
+    curveto (1223.33, 1432) (1242, 1436) (1262, 1436)
+    lineto (1406, 1436)
+    curveto (1426, 1436) (1444.67, 1432) (1462, 1424)
+    curveto (1479.33, 1416.67) (1494.33, 1406.33) (1507, 1393)
+    curveto (1520.33, 1380.33) (1530.67, 1365.33) (1538, 1348)
+    curveto (1546, 1330.67) (1550, 1312) (1550, 1292)
+    lineto (1550, 789)
+    closepath
+
+---------------------
+
