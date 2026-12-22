@@ -42,3 +42,7 @@ https://apps.apple.com/us/app/fontcrafter/id6813784347
 ## Screenshot
 <img width="1016" height="600" alt="Screenshot of FontCrafter version 2.0.1.png" src="https://github.com/listeningwing/FontCrafter/blob/main/Screenshot%20of%20FontCrafter%20version%202.0.1.png" />
 
+<img width="1440" height="900" alt="Screenshot of FontCrafter version 2.0.1.png" src="https://github.com/listeningwing/FontCrafter/blob/main/auto-hinting.png" />
+
+
+
